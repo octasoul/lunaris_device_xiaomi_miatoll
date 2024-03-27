@@ -198,7 +198,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     ApertureMiatoll \
-    LineageSDKMiatoll
+    LineageSDKMiatoll \
+    SM6250LineageSettingsOverlay
 
 # Partitions
 PRODUCT_PACKAGES += \
