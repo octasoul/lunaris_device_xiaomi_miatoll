@@ -1,3 +1,11 @@
 # Allow writing to files in /sys/touchpanel
 allow hal_power_default sysfs_touchpanel:dir search;
 allow hal_power_default sysfs_touchpanel:file rw_file_perms;
+
+# Allow writing to devfreq (CPUBW/LLCC/L3) and KGSL GPU nodes
+allow hal_power_default vendor_sysfs_devfreq:dir search;
+allow hal_power_default vendor_sysfs_devfreq:file rw_file_perms;
+allow hal_power_default vendor_sysfs_devfreq:lnk_file r_file_perms;
+allow hal_power_default vendor_sysfs_kgsl:dir search;
+allow hal_power_default vendor_sysfs_kgsl:file rw_file_perms;
+allow hal_power_default vendor_sysfs_kgsl:lnk_file r_file_perms;
